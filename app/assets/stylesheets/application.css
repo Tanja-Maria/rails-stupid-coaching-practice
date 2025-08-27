@@ -13,3 +13,42 @@
  *= require_tree .
  *= require_self
  */
+
+ #form-input {
+  width: 25%;
+ }
+
+ body {
+  margin: 20px;
+ }
+
+ button {
+  margin-left: 10px;
+  background-color: #1f68d4;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+ }
+
+ .card-style {
+  border-left: 6px solid #d1d2d4;
+  width: 25%;
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;;
+ }
+
+ #card-answer-style {
+  background-color: rgb(255, 252, 214);
+ }
+
+ #link {
+  text-decoration: none;
+  color: #1f68d4;
+ }
+
+ #link:hover {
+  color: rgb(190, 47, 47);
+ }

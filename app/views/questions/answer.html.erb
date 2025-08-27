@@ -1,0 +1,13 @@
+<h1>Stupid Coaching</h1>
+
+<div class="card-style">
+  <p> <%= @question %></p>
+  <p> -You </p>
+</div>
+
+<div class="card-style" id="card-answer-style">
+  <p> <%= @answer %></p>
+  <p> -Your Coach </p>
+</div>
+
+<%= link_to("Ask a new question", ask_path, id: "link") %>
